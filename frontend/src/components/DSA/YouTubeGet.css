@@ -1,0 +1,31 @@
+
+.youtube-video-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+
+  background: linear-gradient(135deg, #6652b5, #8068d6);
+  color: #ffffff;
+
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 3px 8px rgba(102, 82, 181, 0.18);
+
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.youtube-video-btn:hover {
+  background: linear-gradient(135deg, #55419f, #7058c4);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(102, 82, 181, 0.28);
+}

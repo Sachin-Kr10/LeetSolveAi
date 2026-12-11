@@ -1,0 +1,236 @@
+
+.instructions-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: #f4f6fb;
+  color: #182230;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.instructions-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.instructions-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.instructions-tag {
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.instructions-header h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.instructions-header p {
+  max-width: 600px;
+  margin: auto;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.instructions-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.summary-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.summary-card span,
+.summary-card strong {
+  display: block;
+}
+
+.summary-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.summary-card strong {
+  margin-top: 8px;
+  font-size: 25px;
+}
+
+.instructions-card {
+  padding: 25px;
+  margin-bottom: 18px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+}
+
+.instructions-card h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.instructions-card-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.exam-section-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.exam-section-item:last-child {
+  border-bottom: none;
+}
+
+.exam-section-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.section-indicator.easy {
+  background: #16a34a;
+}
+
+.section-indicator.medium {
+  background: #d97706;
+}
+
+.section-indicator.hard {
+  background: #dc2626;
+}
+
+.exam-section-name strong,
+.exam-section-name small {
+  display: block;
+}
+
+.exam-section-name strong {
+  font-size: 14px;
+}
+
+.exam-section-name small {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.section-marks {
+  font-size: 13px;
+}
+
+.instruction-rules {
+  padding-left: 22px;
+  margin: 18px 0 0;
+}
+
+.instruction-rules li {
+  padding: 7px 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.instructions-notice {
+  padding: 19px;
+  margin-bottom: 22px;
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.instructions-notice p {
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.instructions-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.instructions-actions button {
+  padding: 14px 22px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.instructions-back {
+  background: white;
+  border: 1px solid #dbe2ec;
+  color: #334155;
+}
+
+.instructions-start {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+}
+
+.instructions-start:hover {
+  background: #3730a3;
+}
+
+@media (max-width: 600px) {
+  .instructions-page {
+    padding: 25px 12px;
+  }
+
+  .instructions-header h1 {
+    font-size: 25px;
+  }
+
+  .instructions-summary {
+    gap: 7px;
+  }
+
+  .summary-card {
+    padding: 14px 6px;
+  }
+
+  .summary-card strong {
+    font-size: 19px;
+  }
+
+  .instructions-card {
+    padding: 18px;
+  }
+
+  .instructions-actions {
+    flex-direction: column;
+  }
+
+  .instructions-actions button {
+    justify-content: center;
+  }
+}
